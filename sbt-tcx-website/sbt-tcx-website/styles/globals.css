@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0f14;
+  --card: #10161e;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+html, body {
+  height: 100%;
+  background: radial-gradient(1200px 600px at 10% -10%, #12202b 0%, var(--bg) 50%);
+  color: var(--text);
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-2xl px-4 py-2 font-medium shadow hover:shadow-lg transition;
+  background: linear-gradient(90deg, #34d399, #0ea5a4);
+  color: #0b0f14;
+}
+.card {
+  @apply rounded-2xl p-6 shadow-lg bg-[color:var(--card)];
+}
+.navlink {
+  @apply hover:text-emerald-300 transition;
+}
